@@ -1,6 +1,6 @@
 import requests
 
-api_key = ""
+api_key = "e0a421664521c4a7119c9e4941a6e2ce"
 api_url = f"https://api.weatherstack.com/current?access_key={api_key}&query=Manila"
 
 
